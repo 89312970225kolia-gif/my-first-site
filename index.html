@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Мой первый сайт</title>
+    
+      <style>
+
+        html{scroll-behavior: smooth;}
+        
+        @media (max-width: 600px){.hero{flex-direction: column;
+        text-align: center;}}
+
+    nav{background: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-evenly;}
+
+    nav a{margin: 10px;
+    text-decoration: none;
+    color: blue;
+    font-weight: bold;}
+
+    nav a:hover{color: rgb(25, 25, 208);}
+
+    .projects{display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;}
+
+    .project{background: blue;
+    color: #ffffff;
+    padding: 15px;
+    border-radius: 10px;  
+    width: 150px;
+    transition: 0.3s;}
+    
+    .project img{width: 100%;
+    border-radius: 8px;}
+
+
+    .project:hover{background:darkblue;
+    transform: translateY(-7px);}
+
+    .hero{background: white;
+    padding: 40px;
+    margin: 50px auto;
+    max-width: 800px;
+    border-radius: 10px;
+    display:flex; 
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;}
+    
+    .hero-text{text-align: left;}
+
+
+    .hero h1{font-size: 28px;
+    color: black;}
+
+    .hero p{color: gray;
+    margin-bottom: 15px;}
+    
+    body {background-color: #f5f5f5;
+        font-family: Arial, Helvetica, sans-serif;
+        text-align: center; 
+        padding:50px; 
+        max-width: 1000px;
+        margin: auto;}
+
+    header {background: white;
+    padding: 20px; 
+    border-radius: 10px;
+    width: 400px;
+    margin: auto;}
+
+    section {background: white;
+    max-width: 800px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    line-height: 1.6;}
+
+    section:hover{transform: translateY(-5px);
+    transition: 0.3s;}
+
+    h1 {color:black;}
+
+    h2 {color: #222;
+    margin-top: 20px;}
+
+    p{color:rgb(173, 55, 223);line-height: 1.5;}
+
+    ul{color:blueviolet;} 
+
+    button{background-color:blue;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    margin-top: 10px;} 
+
+    button:hover{background-color: darkblue;}
+
+    img{width: 100%;
+    border-radius: 10px;}
+</style>
+</head>
+
+<body>
+    <nav>
+        <a href="#">Главная</a>
+        <a href="#about">Обо мне</a>
+        <a href="#">Навыки</a>
+        <a href="#">Контакты</a>
+    </nav>
+    
+
+    <div class="hero">
+        <div class="hero-text">
+        <h1>Frontend Developer</h1>
+        <p>HTML CSS JavaScript</p>
+        <button onclick="document.querySelector('.projects').scrollIntoView({behavior:'smooth'})">
+            Посмотреть работы
+        </button>
+    </div>
+
+    <img src="https://via.placeholder.com/300">
+    </div>
+
+    <section>
+        <section id="about">
+    <h1>Привет! Я Николай</h1>
+    <p>Я начинающий Web Developer</p>
+    </section>
+
+    <section>
+    <h2>Обо мне</h2>
+    <p>Я изучаю HTML, CSS и JavaScript</p>
+    </section>
+
+    <section>
+    <h2>Навыки</h2>
+    <ul>
+        <li>HTML (начальный уровень)</li>
+        <li>CSS (начальный уровень) </li>
+        <li>JavaScript (начальный уровень)</li>
+        <li>Учусь каждый день</li>
+    </ul>
+    </section>
+
+    <section>
+        <h2>Мои проекты</h2>
+<div class="projects">
+    <div class="project">Сайт 1</div>
+    <div class="project">Сайт 2</div>
+    <div class="project">Сайт 3</div>
+
+    <div class="project">
+        <img src="https://via.placeholder.com/150">
+        <p>Сайт 4</p>
+    </div>
+</div>
+    </section>
+
+    <section>
+    <h2>Контакты</h2>
+    <p>Email: Kolia0709@yandex.ru</p>
+    <button> Написать мне</button> 
+    </section>
+
+<section>    
+<img src="https://via.placeholder.com/400">
+</section>
+
+</body>
+</html>
